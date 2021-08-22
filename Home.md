@@ -31,3 +31,7 @@ Welcome to the laravel-practice wiki!
 - GitHub Pull Requests and Issues
 - indent-rainbow
 - Prettier - Code format
+
+## デプロイ先
+developにマージされた内容は以下のサイトで確認可能
+https://git.heroku.com/peaceful-plateau-46355.git
