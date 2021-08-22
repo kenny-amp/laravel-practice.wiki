@@ -33,6 +33,9 @@ Welcome to the laravel-practice wiki!
 - Prettier - Code format
 
 ## デプロイ先
-developにマージされた内容は以下のサイトで確認可能
+developにマージされた内容は以下のサイトで確認可能予定
 
 https://git.heroku.com/peaceful-plateau-46355.git
+MySQLとRedisのアドオンが必要.無料プランがあるがクレカ情報が必要。
+- https://elements.heroku.com/addons/cleardb
+- https://elements.heroku.com/addons/heroku-redis
