@@ -34,4 +34,5 @@ Welcome to the laravel-practice wiki!
 
 ## デプロイ先
 developにマージされた内容は以下のサイトで確認可能
+
 https://git.heroku.com/peaceful-plateau-46355.git
